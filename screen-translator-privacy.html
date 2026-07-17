@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full Screen Translator Privacy Policy</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f8fafc; color: #1f2937; line-height: 1.65; }
+    main { max-width: 900px; margin: 0 auto; padding: 28px 18px 52px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; }
+    .switcher { display: flex; gap: 8px; margin: 10px 0 16px; }
+    .btn { border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+    .btn.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+    .hidden { display: none; }
+    a { color: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">Privacy Policy</h1>
+    <div class="switcher">
+      <button id="btn-en" class="btn active" type="button">English</button>
+      <button id="btn-zh" class="btn" type="button">中文</button>
+    </div>
+
+    <section id="content-en" class="card">
+      <p><strong>App:</strong> Full Screen Translator (全屏翻译)</p>
+      <p><strong>Effective date:</strong> July 2026</p>
+
+      <h2>1. Information the App Processes</h2>
+      <p>The app processes screenshots or images that you explicitly capture or select, together with text recognized from those images, in order to provide translation.</p>
+
+      <h2>2. On-Device Processing</h2>
+      <p>Text recognition and image rendering are performed on your device using Apple system frameworks. Screenshot images are not uploaded to the developer's servers.</p>
+
+      <h2>3. Translation Service</h2>
+      <p>When a translation is not available from the app's local translation data, recognized text may be sent over an encrypted HTTPS connection to Google Translate for the sole purpose of generating a translation. Google processes this text according to its <a href="https://policies.google.com/privacy">Privacy Policy</a>. The developer does not use the transmitted text for advertising or tracking.</p>
+
+      <h2>4. Local Storage</h2>
+      <p>Temporary images, translation results, and translation preferences may be stored locally on your device as needed to provide the app's features. The app does not require an account.</p>
+
+      <h2>5. Data Sharing and Tracking</h2>
+      <p>We do not sell personal information. The app does not include advertising, analytics tracking, or cross-app tracking. Recognized text is shared only with the translation service described above when necessary to perform the requested translation.</p>
+
+      <h2>6. Data Deletion</h2>
+      <p>You can remove locally stored app data by deleting the app from your device. The developer does not maintain a user account or a server-side history of your screenshots.</p>
+
+      <h2>7. Contact</h2>
+      <p>Email: <a href="mailto:51135414@qq.com">51135414@qq.com</a></p>
+    </section>
+
+    <section id="content-zh" class="card hidden">
+      <p><strong>应用：</strong>全屏翻译</p>
+      <p><strong>生效日期：</strong>2026 年 7 月</p>
+
+      <h2>1. App 处理的信息</h2>
+      <p>为了提供翻译功能，App 会处理由您主动截取或选择的截图、图片，以及从这些图片中识别出的文字。</p>
+
+      <h2>2. 设备端处理</h2>
+      <p>文字识别和译文图片绘制使用 Apple 系统框架在您的设备上完成。截图图片不会上传到开发者的服务器。</p>
+
+      <h2>3. 翻译服务</h2>
+      <p>当 App 的本地翻译数据无法提供译文时，识别出的文字可能通过加密的 HTTPS 连接发送给 Google 翻译，仅用于生成您请求的译文。Google 将依据其<a href="https://policies.google.com/privacy">隐私政策</a>处理这些文字。开发者不会将传输的文字用于广告或跟踪。</p>
+
+      <h2>4. 本地存储</h2>
+      <p>为了提供 App 功能，临时图片、翻译结果和翻译偏好可能保存在您的设备本地。App 不要求创建账号。</p>
+
+      <h2>5. 数据共享与跟踪</h2>
+      <p>我们不会出售个人信息。App 不包含广告、分析跟踪或跨 App 跟踪。只有在完成翻译确有需要时，识别出的文字才会与上述翻译服务共享。</p>
+
+      <h2>6. 数据删除</h2>
+      <p>您可以通过从设备中删除 App 来清除本地保存的 App 数据。开发者不会建立用户账号，也不会在服务器端保存您的截图历史。</p>
+
+      <h2>7. 联系方式</h2>
+      <p>邮箱：<a href="mailto:51135414@qq.com">51135414@qq.com</a></p>
+    </section>
+  </main>
+
+  <script>
+    const btnEn = document.getElementById('btn-en');
+    const btnZh = document.getElementById('btn-zh');
+    const en = document.getElementById('content-en');
+    const zh = document.getElementById('content-zh');
+    const title = document.getElementById('title');
+
+    function show(lang) {
+      const isEn = lang === 'en';
+      en.classList.toggle('hidden', !isEn);
+      zh.classList.toggle('hidden', isEn);
+      btnEn.classList.toggle('active', isEn);
+      btnZh.classList.toggle('active', !isEn);
+      title.textContent = isEn ? 'Privacy Policy' : '隐私政策';
+    }
+
+    btnEn.addEventListener('click', () => show('en'));
+    btnZh.addEventListener('click', () => show('zh'));
+  </script>
+</body>
+</html>
